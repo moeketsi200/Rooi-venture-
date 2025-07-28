@@ -1,0 +1,742 @@
+//index
+
+.hero img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 4px solid #2E8B57;
+}
+
+main.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+main section {
+    background-color: #fff;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+nav a.active {
+    color: #FFD700;
+    border-bottom: 2px solid #FFD700;
+}
+
+header {
+    background-color: #2E8B57;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+.branding h1 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    margin: 0;
+    color: #FFD700;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    nav {
+        margin-top: 1rem;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+}
+
+//contacts
+
+/* Contact Page */
+.container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.contact-section,
+.social-section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.7rem;
+    margin-top: 0.3rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.contact-form button {
+    margin-top: 1.5rem;
+    background-color: #2E8B57;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.contact-form button:hover {
+    background-color: #246b47;
+}
+
+.social-links {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    color: #2E8B57;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+//blog
+
+/* Base styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F5FFF8;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: #2E8B57;
+}
+
+a:hover {
+    color: #FFD700;
+}
+
+/* Header styles */
+header {
+    background-color: #2E8B57;
+    color: white;
+    padding: 1rem 2rem;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+h1 {
+    font-size: 2rem;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    margin: 0;
+    color: #FFD700;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+nav a {
+    color: white;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+/* Banner */
+.banner img {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+/* Blog container */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+/* Main blog content */
+main {
+    flex: 3;
+}
+
+.blog-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.blog-post {
+    background-color: white;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    border-left: 6px solid #2E8B57;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.blog-post:hover {
+    background-color: #eaffec;
+}
+
+.title-link {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2E8B57;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* Share buttons */
+.share-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.share-buttons a {
+    font-size: 0.9rem;
+    color: #2E8B57;
+    padding: 6px 10px;
+    border: 1.5px solid #2E8B57;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.share-buttons a:hover {
+    background-color: #2E8B57;
+    color: white;
+}
+
+/* Sidebar */
+aside {
+    flex: 1;
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+aside h2 {
+    border-bottom: 2px solid #2E8B57;
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+aside ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+aside li {
+    margin-bottom: 0.8rem;
+}
+
+/* Footer */
+footer {
+    background-color: #e6f6eb;
+    color: #333;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .header-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+nav a.active {
+    color: #FFD700;
+    border-bottom: 2px solid #FFD700;
+}
+
+/* About page styling */
+.about-intro {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.about-section {
+    background-color: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.about-section h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #2E8B57;
+    padding-bottom: 0.5rem;
+}
+
+.about-section ul {
+    padding-left: 1.5rem;
+    margin-top: 1rem;
+}
+
+.about-section li {
+    margin-bottom: 0.7rem;
+}
+
+// blog 1
+
+/* Shared blog post article styling */
+.blog-post {
+  background-color: white;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-left: 6px solid #2E8B57;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  line-height: 1.7;
+}
+
+.blog-post h2 {
+  color: #2E8B57;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.blog-post ul {
+  padding-left: 1.2rem;
+  margin: 1rem 0;
+}
+
+.blog-post ul li {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+/* Social share buttons */
+.share-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.share-buttons a {
+  font-size: 0.9rem;
+  color: #2E8B57;
+  border: 1.5px solid #2E8B57;
+  padding: 6px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.share-buttons a:hover {
+  background-color: #2E8B57;
+  color: white;
+}
+
+/* Reuse existing banner styles */
+.banner img {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 4px solid #2E8B57;
+}
+
+/* Ensure .container is already defined like this */
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Responsive support */
+@media (max-width: 768px) {
+  .blog-post {
+    padding: 1.5rem;
+  }
+}
+
+//most attractions
+/* Existing site-wide styles (header, footer, nav, etc.) remain unchanged */
+
+/* Article Content */
+main.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.blog-post {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    color: #333;
+    line-height: 1.6;
+}
+
+.blog-post h2 {
+    color: #2E8B57;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.blog-post p {
+    margin-bottom: 1.2rem;
+}
+
+/* Attraction Section */
+.attraction {
+    margin-bottom: 2rem;
+}
+
+.attraction h3 {
+    color: #2E8B57;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.attraction img {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin: 0.5rem 0 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.attraction p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* Emphasis paragraph at the end */
+.blog-post em {
+    display: block;
+    background-color: #eaffec;
+    padding: 1rem;
+    border-left: 4px solid #2E8B57;
+    border-radius: 4px;
+    font-style: normal;
+    font-weight: 500;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .blog-post h2 {
+        font-size: 1.5rem;
+    }
+
+    .attraction h3 {
+        font-size: 1.2rem;
+    }
+
+    .attraction img {
+        max-height: 200px;
+    }
+}
+
+//all header
+/* Header container */
+header {
+    background-color: #2E8B57;
+    padding: 1.5rem 2rem;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.branding {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    margin: 0;
+    color: #FFD700;
+}
+
+/* Nav styles */
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+
+// trips 
+
+.cta-box {
+    margin-top: 2rem;
+    padding: 1rem 1.5rem;
+    background-color: #e6f6eb;
+    border-left: 4px solid #2E8B57;
+    border-radius: 6px;
+}
+
+.cta-box h4 {
+    margin-top: 0;
+    color: #2E8B57;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 10px 16px;
+    background-color: #2E8B57;
+    color: white;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+.cta-button:hover {
+    background-color: #246b45;
+}
+
+//hiking
+
+/* -------- Typography & Base -------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fefefe;
+  color: #333;
+  line-height: 1.7;
+  padding: 0;
+  margin: 0;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem 1rem;
+}
+
+/* -------- Article Titles -------- */
+main h1,
+main h2 {
+  text-align: center;
+  color: #1d3557;
+  margin-bottom: 1rem;
+}
+
+main p {
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+/* -------- Trail Section Style -------- */
+section {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+section:hover {
+  transform: scale(1.01);
+}
+
+section h2 {
+  color: #e63946;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+section p {
+  margin: 0.5rem 0;
+}
+
+/* -------- Images -------- */
+section img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin: 1rem 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* -------- Footer -------- */
+footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+  background-color: #f1f1f1;
+  color: #666;
+  border-top: 1px solid #ddd;
+  margin-top: 2rem;
+}
+
+/* -------- Responsive Layout -------- */
+@media (max-width: 768px) {
+  main {
+    padding: 1rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+}
+
+/* -------- Clean & Consistent Image Styling -------- */
+section img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  margin: 1rem 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+section img:hover {
+  transform: scale(1.01);
+}
+
