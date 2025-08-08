@@ -1,4 +1,4 @@
-//index
+/* index */
 
 .hero img {
     width: 100%;
@@ -92,7 +92,7 @@ nav a:hover {
     }
 }
 
-//contacts
+/* contacts */
 
 /* Contact Page */
 .container {
@@ -159,7 +159,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
-//blog
+/* blog */
 
 /* Base styles */
 body {
@@ -397,7 +397,7 @@ nav a.active {
     margin-bottom: 0.7rem;
 }
 
-// blog 1
+/* blog 1 */
 
 /* Shared blog post article styling */
 .blog-post {
@@ -473,7 +473,7 @@ nav a.active {
   }
 }
 
-//most attractions
+/* most attractions */
 /* Existing site-wide styles (header, footer, nav, etc.) remain unchanged */
 
 /* Article Content */
@@ -555,7 +555,7 @@ main.container {
     }
 }
 
-//all header
+/* all header */
 /* Header container */
 header {
     background-color: #2E8B57;
@@ -607,7 +607,7 @@ nav a:hover {
 }
 
 
-// trips 
+/* trips */
 
 .cta-box {
     margin-top: 2rem;
@@ -638,7 +638,7 @@ nav a:hover {
     background-color: #246b45;
 }
 
-//hiking
+/* hiking */
 
 /* -------- Typography & Base -------- */
 body {
